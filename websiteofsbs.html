@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shaheed Bhagat Singh Mahila B.Ed. College</title>
+
+<style>
+
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+/* HEADER */
+
+header {
+    background: #1c1c1c;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a6ce39;
+}
+
+.contact {
+    margin-top: 25px;
+}
+
+.contact a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* IMAGE SLIDER */
+
+.slider {
+    width: 100%;
+    height: 350px;
+    background: #28180f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.slider img {
+    width: 480px;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.prev {
+    left: 15px;
+}
+
+.next {
+    right: 15px;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 10%;
+}
+
+.about img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    box-shadow: 0 4px 15px #ccc;
+}
+
+.about-content {
+    max-width: 550px;
+}
+
+.about-content h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.about-content h3 {
+    color: #79a82d;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* NOTICE */
+
+.notice {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+
+/* QUICK LINKS */
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 15px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    width: 180px;
+    height: 120px;
+    border: 1px dashed #8bc34a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    background: #f1f8e9;
+    transform: translateY(-5px);
+}
+
+.service-box h3 {
+    font-size: 14px;
+    color: #333;
+}
+
+.service-box span {
+    font-size: 28px;
+    color: #c89b65;
+}
+
+/* OTHER SECTIONS */
+
+.section {
+    padding: 45px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.section p {
+    color: #777;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #1c1c1c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 8px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .slider {
+        height: 250px;
+    }
+
+    .slider img {
+        width: 75%;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .about img {
+        width: 90%;
+    }
+
+    .about-content h2 {
+        font-size: 20px;
+    }
+
+    .services {
+        gap: 12px;
+    }
+
+    .service-box {
+        width: 140px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+    <img src="file:///C:/Users/hp/OneDrive/Desktop/projectforresume/bhagatsingh.jpg" alt="College Logo">
+</div>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#profile">Profile</a>
+    <a href="#academics">Academics</a>
+    <a href="#students">Students</a>
+    <a href="#infrastructure">Infrastructure</a>
+    <a href="#library">Library</a>
+    <a href="#ncte">NCTE</a>
+    <a href="#gallery">Gallery</a>
+</nav>
+
+<div class="contact">
+    <a href="#contact">Contact Us</a>
+</div>
+
+</header>
+
+
+<!-- IMAGE SLIDER -->
+
+<section class="slider" id="home">
+
+<button class="prev" onclick="changeSlide(-1)">❮</button>
+
+<img id="slideImage" src="file:///C:/Users/hp/OneDrive/Desktop/projectforresume/sbsphoto.jpg"
+alt="College Building">
+
+<button class="next" onclick="changeSlide(1)">❯</button>
+
+</section>
+
+
+<!-- ABOUT COLLEGE -->
+
+<section class="about" id="profile">
+
+<img src="file:///C:/Users/hp/OneDrive/Desktop/projectforresume/sbsphoto2.jpg" alt="College Campus">
+
+<div class="about-content">
+
+<h2>
+Shaheed Bhagat Singh Mahila B.Ed. College
+</h2>
+
+<h3>(Private Mahila B.Ed. College)</h3>
+
+<p>
+Shaheed Bhagat Singh Mahila B.Ed. College is a private
+Mahila B.Ed. College affiliated to the University of Rajasthan
+and recognised by NCTE.
+</p>
+
+<p>
+The college is committed to providing quality education
+and developing professional skills among future teachers.
+Our institution provides a supportive learning environment
+for students.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- NOTICE BAR -->
+
+<div class="notice">
+
+Shaheed Bhagat Singh Mahila B.Ed. College envisions itself
+as a leader in regional, national and international education.
+
+</div>
+
+
+<!-- QUICK SERVICES -->
+
+<section class="services" id="academics">
+
+<div class="service-box">
+<span>♧</span>
+<h3>B.Ed. Prospectus</h3>
+</div><br>
+
+<div class="service-box">
+<span>📄</span>
+<h3>Application Form</h3>
+</div>
+
+<div class="service-box" id="students">
+<span>👨‍🏫</span>
+<h3>Staff</h3>
+</div>
+
+</section>
+
+
+<!-- ACADEMICS -->
+
+<section class="section">
+
+<h2>Academics</h2>
+
+<p>
+Our college provides teacher education and academic
+development opportunities for aspiring teachers.
+</p>
+
+</section>
+
+
+<!-- INFRASTRUCTURE -->
+
+<section class="section" id="infrastructure">
+
+<h2>Our Infrastructure</h2>
+
+<p>
+The college campus provides facilities for teaching,
+learning and student development.
+</p>
+
+</section>
+
+
+<!-- LIBRARY -->
+
+<section class="section" id="library">
+
+<h2>College Library</h2>
+
+<p>
+The college library supports students with educational
+books and learning resources.
+</p>
+
+</section>
+
+
+<!-- NCTE -->
+
+<section class="section" id="ncte">
+
+<h2>NCTE Information</h2>
+
+<p>
+Find information related to college recognition
+and teacher education.
+</p>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="section" id="gallery">
+
+<h2>College Gallery</h2>
+
+<img src="file:///C:/Users/hp/OneDrive/Desktop/projectforresume/sbsphoto2.jpg"
+alt="College Building"
+style="width:250px; max-width:100%; margin:10px;">
+
+<img src="file:///C:/Users/hp/OneDrive/Desktop/projectforresume/sbsphoto3.jpg"
+alt="College Campus"
+style="width:250px; max-width:100%; margin:10px;">
+
+</section>
+
+
+<!-- CONTACT -->
+
+<footer id="contact">
+
+<h2>Contact Us</h2>
+
+<p>Shaheed Bhagat Singh Mahila B.Ed. College</p>
+
+<p>Jobner, Jaipur, Rajasthan</p>
+
+<p>For admission and other information, contact the college.</p>
+
+<p>© 2026 Shaheed Bhagat Singh Mahila B.Ed. College</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT IMAGE SLIDER -->
+
+<script>
+
+let images = [
+    "file:///C:/Users/hp/OneDrive/Desktop/projectforresume/sbsphoto3.jpg",
+    file:///C:/Users/hp/OneDrive/Desktop/projectforresume/sbsphoto3.jpg,
+    "file:///C:/Users/hp/OneDrive/Desktop/projectforresume/sbsphoto.jpg"
+];
+
+let index = 0;
+
+function changeSlide(direction) {
+
+    index = index + direction;
+
+    if(index >= images.length) {
+        index = 0;
+    }
+
+    if(index < 0) {
+        index = images.length - 1;
+    }
+
+    document.getElementById("slideImage").src = images[index];
+
+}
+
+// Automatic slider
+
+setInterval(function() {
+
+    changeSlide(1);
+
+}, 4000);
+
+</script>
+
+</body>
+</html>
